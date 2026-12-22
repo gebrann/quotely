@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>quotely basic</title>
+  <meta name="claude:search" content="A plain HTML and CSS layout of the quotely quote generator. It has no JavaScript, so it shows one fixed quote and the buttons do nothing.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>quote<span>ly</span></h1>
+      <p>A little spark, one quote at a time.</p>
+    </header>
+
+    <nav class="filters" aria-label="Quote categories">
+      <button type="button" class="filter" data-category="All" aria-pressed="true">All</button>
+      <button type="button" class="filter" data-category="Motivation" aria-pressed="false">Motivation</button>
+      <button type="button" class="filter" data-category="Life" aria-pressed="false">Life</button>
+      <button type="button" class="filter" data-category="Wisdom" aria-pressed="false">Wisdom</button>
+    </nav>
+
+    <section class="card" aria-live="polite">
+      <span class="tag" id="quote-category">Wisdom</span>
+      <blockquote id="quote-text">“Listen long enough to be surprised.”</blockquote>
+      <p class="author" id="quote-author">— Ada Fenwick</p>
+    </section>
+
+    <div class="actions">
+      <button type="button" class="button primary" id="new-button">New Quote</button>
+      <button type="button" class="button" id="copy-button">Copy</button>
+      <button type="button" class="button" id="favorite-button" aria-pressed="false">Favorite</button>
+    </div>
+
+    <p class="status" id="status" role="status"></p>
+
+    <section class="favorites">
+      <h2>Favorites</h2>
+      <p class="empty" id="empty-message">No favorites yet. </p>
+      <ul id="favorites-list"></ul>
+    </section>
+
+    <footer>Sample quotes. The authors are fictional.</footer>
+  </main>
+
+</body>
+</html>
