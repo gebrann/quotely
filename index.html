@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>quotely basic</title>
-  <meta name="claude:search" content="A plain HTML and CSS layout of the quotely quote generator. It has no JavaScript, so it shows one fixed quote and the buttons do nothing.">
+  <title>quotely</title>
+  <meta name="claude:search" content="quotely is a random quote generator with Motivation, Life and Wisdom filters. You can copy quotes and save favorites in your browser. Dark design with lime-green accents.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -22,27 +22,29 @@
     </nav>
 
     <section class="card" aria-live="polite">
-      <span class="tag" id="quote-category">Wisdom</span>
-      <blockquote id="quote-text">“Listen long enough to be surprised.”</blockquote>
-      <p class="author" id="quote-author">— Ada Fenwick</p>
+      <span class="tag" id="quote-category"></span>
+      <blockquote id="quote-text"></blockquote>
+      <p class="author" id="quote-author"></p>
     </section>
 
     <div class="actions">
       <button type="button" class="button primary" id="new-button">New Quote</button>
       <button type="button" class="button" id="copy-button">Copy</button>
-      <button type="button" class="button" id="favorite-button" aria-pressed="false">Favorite</button>
+      <button type="button" class="button" id="favorite-button" aria-pressed="false">♡ Favorite</button>
     </div>
 
     <p class="status" id="status" role="status"></p>
 
     <section class="favorites">
       <h2>Favorites</h2>
-      <p class="empty" id="empty-message">No favorites yet. </p>
+      <p class="empty" id="empty-message">No favorites yet. Tap ♡ to save a quote.</p>
       <ul id="favorites-list"></ul>
     </section>
 
     <footer>Sample quotes. The authors are fictional.</footer>
   </main>
 
+  <script src="quotes.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
